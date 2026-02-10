@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+html, body {
+  height: 100%;
+}
+nav a{
+    text-decoration: none;
+    padding: 7px 25px;
+    display: inline-block;
+}
+p{
+  line-height: 1.5rem;
+}
