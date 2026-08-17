@@ -1,7 +1,8 @@
-🛒 Modern E-Commerce Store
+Modern E-Commerce Store
 
 An e-commerce platform built for speed and security. This project features a fully functional authentication system and a dark mode toggle for an enhanced user experience.
-🚀 Tech Stack
+
+Tech Stack
 
     Frontend: React 19
 
@@ -15,7 +16,9 @@ An e-commerce platform built for speed and security. This project features a ful
 
     Routing: React Router DOM 7
 
-✨ Key Features
+    AI Tools: AI-Assisted Development
+
+Key Features
 
     Authentication: Secure Sign Up and Sign In powered by Supabase Auth.
 
@@ -27,7 +30,7 @@ An e-commerce platform built for speed and security. This project features a ful
 
     Support System: A functional contact form that sends messages directly to the database.
 
-📂 Project Structure
+Project Structure
 
     src/components: Reusable UI elements (Header, Footer, ProductCard).
 
@@ -37,7 +40,7 @@ An e-commerce platform built for speed and security. This project features a ful
 
     src/Supabase.ts: Client configuration for database connection.
 
-🛡️ Security
+Security
 
 This project follows security best practices by:
 
